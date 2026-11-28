@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santosh Mohanasundaram — XR Design Engineer</title>
+  <meta name="description" content="Santosh Mohanasundaram is an XR Design Engineer in Chennai, building AR, VR and smart-glasses experiences with Unity, OpenXR, AR Foundation and Unreal Engine.">
+  <meta name="author" content="Santosh Mohanasundaram">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Santosh Mohanasundaram — XR Design Engineer">
+  <meta property="og:description" content="Building immersive and spatial computing experiences: AR/VR, smart glasses, Unity, OpenXR.">
+  <meta property="og:image" content="assets/Photo_Close.jpeg">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Santosh Mohanasundaram, home">
+        <svg class="logo__mark" viewBox="0 0 48 24" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient>
+            <linearGradient id="logo-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".28"/><stop offset="1" stop-color="#8b7bff" stop-opacity=".06"/></linearGradient>
+            <linearGradient id="logo-glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <clipPath id="logo-lenses"><path d="M5 7 L6.4 14.5 Q7 18 10.6 18 H15.6 Q19.2 18 19.8 14.5 L21 7 Z M27 7 L28.2 14.5 Q28.8 18 32.4 18 H37.4 Q41 18 41.6 14.5 L43 7 Z"/></clipPath>
+          </defs>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 7 L6.4 14.5 Q7 18 10.6 18 H15.6 Q19.2 18 19.8 14.5 L21 7 Z M27 7 L28.2 14.5 Q28.8 18 32.4 18 H37.4 Q41 18 41.6 14.5 L43 7 Z" fill="url(#logo-glass)" stroke="url(#logo-stroke)" stroke-width="1.6"/>
+            <rect class="logo__glint" x="-14" y="4" width="10" height="18" fill="url(#logo-glint)" clip-path="url(#logo-lenses)" transform="skewX(-20)"/>
+            <path d="M1.5 7 H46.5" stroke="url(#logo-stroke)" stroke-width="2"/>
+            <path d="M21 10 Q24 8 27 10" stroke="url(#logo-stroke)" stroke-width="1.5"/>
+            <path class="logo__hud" d="M31 11.5 H35.5" stroke="#5ef0ff" stroke-width="1.2"/>
+            <circle class="logo__dot" cx="38.4" cy="11.5" r=".9" fill="#3dfc9a"/>
+            <circle cx="3.6" cy="10.2" r="1.3" fill="#07090d" stroke="url(#logo-stroke)" stroke-width="1"/>
+          </g>
+        </svg>
+        <span class="logo__name">Santosh<span>.</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav__bar"></span><span class="nav__bar"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul id="nav-menu" class="nav__menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact" class="btn btn--small">Let's talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero__floor" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="eyebrow"><span class="pulse"></span>XR Design Engineer @ TAMIZH · Chennai, India</p>
+        <h1>Bringing the digital and real worlds <em>closer together.</em></h1>
+        <p class="lead">I'm Santosh. I design and build AR, VR and smart-glasses experiences — from 480×480 heads-up interfaces to immersive Unity apps and the hardware that runs them.</p>
+        <div class="hero__cta">
+          <a class="btn" href="#projects">View my projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="assets/Santosh_XR_Resume.pdf" download>Download résumé</a>
+        </div>
+        <ul class="chips" aria-label="Core tools">
+          <li>Unity</li><li>OpenXR</li><li>AR Foundation</li><li>Meta Quest</li><li>Unreal Engine</li><li>Blender</li><li>Figma</li>
+        </ul>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__photo reveal">
+          <img src="assets/Photo_Close.jpeg" alt="Portrait of Santosh Mohanasundaram" width="264" height="291" loading="lazy">
+          <div class="about__frame" aria-hidden="true"></div>
+        </div>
+        <div class="about__text reveal">
+          <p class="kicker">01 — About</p>
+          <h2>Engineer by training, XR builder by obsession.</h2>
+          <p>Hey! I'm Santosh, someone who's always excited to build things that bring the digital and real worlds closer together.</p>
+          <p>I work in Extended Reality (XR), exploring how AR, VR and smart glasses can change the way we learn, work and experience the world — from designing interfaces for smart glasses to building immersive experiences in Unity.</p>
+          <p>With a background in Electrical &amp; Electronics Engineering, I'm just as at home on the hardware side: integrating cameras and sensors with STM32 and Rubik Pi 3, testing data transfer over TCP, Bluetooth and Wi-Fi, and debugging XR runtimes on embedded devices.</p>
+          <p>My journey combines engineering, creativity and problem-solving. I've worked on XR applications, educational AR experiences and hardware integration. I enjoy experimenting with new technologies, figuring out how things work, and finding practical ways to make ideas better.</p>
+          <dl class="stats">
+            <div><dt>10+</dt><dd>XR &amp; engineering<br>projects built</dd></div>
+            <div><dt>8</dt><dd>internships across XR,<br>electronics &amp; industry</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK (industry) ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">02 — Selected work</p>
+          <h2>What I've built on the job.</h2>
+        </header>
+
+        <div class="work">
+          <!-- ARGO -->
+          <article class="card card--wide reveal">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200" class="hud">
+                <rect x="100" y="20" width="160" height="160" rx="6" class="hud__frame"/>
+                <text x="112" y="44" class="hud__txt">09:41</text>
+                <text x="248" y="44" class="hud__txt" text-anchor="end">87%</text>
+                <line x1="112" y1="54" x2="248" y2="54" class="hud__line"/>
+                <rect x="112" y="66" width="136" height="24" rx="4" class="hud__sel"/>
+                <text x="122" y="82" class="hud__txt hud__txt--inv">▸ Navigation</text>
+                <text x="122" y="110" class="hud__txt">  Camera</text>
+                <text x="122" y="134" class="hud__txt">  Messages</text>
+                <text x="122" y="158" class="hud__txt">  Settings</text>
+                <circle cx="56" cy="100" r="22" class="hud__ring"/>
+                <path d="M56 84v32M40 100h32" class="hud__line"/>
+                <text x="56" y="140" class="hud__cap" text-anchor="middle">scroll-wheel</text>
+                <text x="180" y="196" class="hud__cap" text-anchor="middle">480 × 480 · monochrome green</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">TAMIZH R&amp;D · 2026 · Smart glasses</p>
+              <h3>Heads-up interface for DigiLens ARGO smart glasses</h3>
+              <p>Designed smart-glasses interface flows in Figma and built them in Unity for a 480 × 480 monochrome green display — animations, panel transitions, scrolling, button interactions, typography and audio feedback, all tested on-device.</p>
+              <ul class="card__points">
+                <li>Tested camera &amp; sensor workflows (STM32, OIS camera) via Android Logcat and TCP-based Unity integration</li>
+                <li>Investigated profiling, Android OS flashing, GPU/OpenCL, display flicker and OpenXR runtime issues on ARGO and Rubik Pi 3</li>
+                <li>Measured Bluetooth vs Wi-Fi camera-frame transfer — frame counts and battery usage</li>
+              </ul>
+              <ul class="tags"><li>Unity</li><li>Figma</li><li>OpenXR</li><li>STM32</li><li>Rubik Pi 3</li><li>ADB</li></ul>
+            </div>
+          </article>
+
+          <!-- Akcero -->
+          <article class="card card--wide card--flip reveal">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <path d="M60 150 L160 170 L260 150 L260 140 L160 160 L60 140 Z" class="ar__book"/>
+                <path d="M60 140 L160 160 L160 150 L60 130Z M260 140 L160 160 L160 150 L260 130Z" class="ar__page"/>
+                <rect x="120" y="128" width="80" height="22" class="ar__marker" transform="skewX(-10)"/>
+                <g class="ar__float">
+                  <path d="M160 40 L196 60 L196 100 L160 120 L124 100 L124 60 Z" class="ar__cube"/>
+                  <path d="M124 60 L160 80 L196 60 M160 80 L160 120" class="ar__cube"/>
+                </g>
+                <path d="M160 124 L160 138" class="ar__beam"/>
+                <text x="268" y="40" class="ar__lbl" text-anchor="end">238 MB</text>
+                <text x="268" y="58" class="ar__lbl ar__lbl--hi" text-anchor="end">→ 43 MB</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Akcero Software · 2026 · Educational AR</p>
+              <h3>AR learning modules for NCERT textbooks</h3>
+              <p>Built interactive AR experiences that bring school textbook pages to life on Android, with Vuforia Extended Tracking so 3D content stays visible even when the page leaves the camera view.</p>
+              <ul class="card__points">
+                <li>Designed an Addressables + Firebase asset-delivery workflow that cut the APK from <strong>238 MB to 43 MB (−82%)</strong></li>
+                <li>Validated content loading, tracking and asset delivery on supported Android devices</li>
+              </ul>
+              <ul class="tags"><li>Unity</li><li>C#</li><li>AR Foundation</li><li>Vuforia</li><li>Addressables</li><li>Firebase</li></ul>
+            </div>
+          </article>
+
+          <!-- Satori -->
+          <article class="card card--wide reveal">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <path d="M90 80 Q90 62 110 62 H210 Q230 62 230 80 V122 Q230 140 210 140 H184 Q172 140 166 128 L160 118 L154 128 Q148 140 136 140 H110 Q90 140 90 122 Z" class="vr__hs"/>
+                <circle cx="128" cy="101" r="16" class="vr__lens"/>
+                <circle cx="192" cy="101" r="16" class="vr__lens"/>
+                <path d="M90 92 H66 M230 92 H254" class="vr__hs"/>
+                <ellipse cx="160" cy="176" rx="110" ry="10" class="vr__ring"/>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Satori XR · 2025 · Automotive XR</p>
+              <h3>Automobile XR application</h3>
+              <p>Developed an automotive XR app in Unity and C#, integrating interactive 3D vehicle models into immersive AR/VR experiences, and tested interaction and visualisation of automotive components.</p>
+              <ul class="tags"><li>Unity</li><li>C#</li><li>ARCore</li><li>AR / VR</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">03 — Projects &amp; research</p>
+            <h2>Ideas I've turned into working things.</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="xr" aria-pressed="false">XR</button>
+            <button class="filter" data-filter="eng" aria-pressed="false">Engineering</button>
+          </div>
+        </header>
+
+        <div class="work projects">
+          <!-- VR teleoperated EV -->
+          <article class="card card--wide reveal" data-cat="xr eng">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <!-- headset -->
+                <path d="M30 70 Q30 58 42 58 H98 Q110 58 110 70 V92 Q110 104 98 104 H82 L70 94 L58 104 H42 Q30 104 30 92 Z" class="vr__hs"/>
+                <circle cx="52" cy="81" r="9" class="vr__lens"/><circle cx="88" cy="81" r="9" class="vr__lens"/>
+                <!-- signal -->
+                <path d="M124 80 q10 -10 20 0 q10 10 20 0 q10 -10 20 0" class="sig"/>
+                <!-- scooter -->
+                <circle cx="214" cy="146" r="20" class="bot__wheel"/>
+                <circle cx="290" cy="146" r="20" class="bot__wheel"/>
+                <path d="M214 146 L240 120 H272 L290 146 M240 120 L232 84 H220 M272 120 L266 104 H244" class="ev__frame"/>
+                <rect x="198" y="40" width="44" height="20" rx="4" class="ev__abs"/>
+                <text x="220" y="54" class="ev__txt" text-anchor="middle">ABS</text>
+                <text x="70" y="140" class="hud__cap" text-anchor="middle">first-person control</text>
+                <text x="70" y="186" class="bot__lbl" text-anchor="middle">BEST PROJECT · EEE</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Final-year project · 2025 — 2026 · VR + EV</p>
+              <h3>VR-teleoperated electric two-wheeler with anti-lock braking</h3>
+              <p>A virtual-reality teleoperation system that lets a rider control an electric two-wheeler remotely with an immersive first-person view, paired with an adaptive ABS that regulates brake pressure dynamically.</p>
+              <ul class="card__points">
+                <li><strong>Best Project Award</strong> — Department of Electrical &amp; Electronics Engineering, CEG</li>
+              </ul>
+              <ul class="tags"><li>VR</li><li>Teleoperation</li><li>ABS control</li><li>Electric vehicles</li></ul>
+            </div>
+          </article>
+
+          <!-- ATM -->
+          <article class="card card--wide card--flip reveal" data-cat="xr">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <g class="atm__layer atm__layer--3"><path d="M160 34 L250 70 L160 106 L70 70 Z"/></g>
+                <g class="atm__layer atm__layer--2"><path d="M160 64 L250 100 L160 136 L70 100 Z"/></g>
+                <g class="atm__layer atm__layer--1"><path d="M160 94 L250 130 L160 166 L70 130 Z"/></g>
+                <path d="M130 128 l14 -10 l14 6 l18 -14 l14 8" class="atm__scene"/>
+                <text x="262" y="74" class="hud__cap">t − 2</text>
+                <text x="262" y="104" class="hud__cap">t − 1</text>
+                <text x="262" y="134" class="ar__lbl ar__lbl--hi">now</text>
+                <circle cx="40" cy="44" r="18" class="atm__clock"/>
+                <path d="M40 32 V44 L50 50" class="atm__clock"/>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Research lead · 2024 — 2025 · Spatial computing</p>
+              <h3>Artificial Time Machine (A.T.M)</h3>
+              <p>Led a research team tackling a key barrier to Metaverse adoption — avatar-based human representation — by building an XR system that continuously captures and reconstructs real-world environments over time.</p>
+              <ul class="card__points">
+                <li>Lets users explore past events in a 3D spatiotemporal framework</li>
+                <li>Enables immersive monitoring, activity analysis and realistic human representation for better situational awareness</li>
+              </ul>
+              <ul class="tags"><li>XR</li><li>3D reconstruction</li><li>Metaverse</li><li>Research</li></ul>
+            </div>
+          </article>
+
+          <!-- AutoScope AR -->
+          <article class="card reveal" data-cat="xr">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <rect x="104" y="18" width="112" height="170" rx="16" class="phone"/>
+                <path d="M128 120 L140 102 H182 L196 120 H204 V134 H116 V120 Z" class="ar__cube"/>
+                <circle cx="136" cy="136" r="8" class="vr__lens"/><circle cx="184" cy="136" r="8" class="vr__lens"/>
+                <rect x="126" y="40" width="68" height="20" rx="10" class="toggle"/>
+                <rect x="160" y="42" width="32" height="16" rx="8" class="toggle__on"/>
+                <text x="143" y="54" class="hud__cap" text-anchor="middle">3D</text>
+                <text x="176" y="54" class="toggle__txt" text-anchor="middle">AR</text>
+                <path d="M120 160 H200" class="ar__beam"/>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">2024 — 2025 · Mobile AR</p>
+              <h3>AutoScope AR</h3>
+              <p>An AR vehicle-visualisation app for exploring high-fidelity car models in both 3D and AR modes — with seamless mode switching, intuitive navigation, interactive controls and immersive audio.</p>
+              <ul class="tags"><li>Unity</li><li>ARCore</li><li>C#</li></ul>
+            </div>
+          </article>
+
+          <!-- ElectroLearn VR -->
+          <article class="card reveal" data-cat="xr">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <circle cx="160" cy="100" r="62" class="motor__stator"/>
+                <circle cx="160" cy="100" r="34" class="motor__rotor"/>
+                <g class="motor__coils">
+                  <rect x="152" y="30" width="16" height="22" rx="3"/><rect x="152" y="148" width="16" height="22" rx="3"/>
+                  <rect x="90" y="92" width="22" height="16" rx="3"/><rect x="208" y="92" width="22" height="16" rx="3"/>
+                </g>
+                <path d="M164 82 L152 102 H166 L156 120" class="motor__bolt"/>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">2024 · Educational VR</p>
+              <h3>ElectroLearn VR</h3>
+              <p>A VR learning experience that teaches electrical machines hands-on — electric scooters, induction motors and DC motors — by letting students explore them in 3D.</p>
+              <ul class="tags"><li>VR</li><li>Unity</li><li>EdTech</li></ul>
+            </div>
+          </article>
+
+          <!-- Solenix -->
+          <article class="card reveal" data-cat="eng">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <rect x="70" y="70" width="150" height="60" rx="6" class="sol__body"/>
+                <path d="M86 70 v60 M102 70 v60 M118 70 v60 M134 70 v60 M150 70 v60 M166 70 v60 M182 70 v60 M198 70 v60" class="sol__coil"/>
+                <g class="sol__plunger"><rect x="150" y="88" width="110" height="24" rx="4"/></g>
+                <path d="M70 150 q20 -14 40 0 t40 0 t40 0 t40 0" class="sig"/>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">2023 — 2024 · Electromechanical</p>
+              <h3>Solenix IC: Power Pulse</h3>
+              <p>An electrically assisted internal-combustion engine using a solenoid-based actuation system — including coil design and COMSOL electrical simulation for performance and efficiency analysis.</p>
+              <ul class="tags"><li>COMSOL</li><li>Coil design</li><li>Simulation</li></ul>
+            </div>
+          </article>
+
+          <!-- ScavengeX -->
+          <article class="card reveal" data-cat="eng">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <rect x="110" y="70" width="100" height="60" rx="8" class="bot__body"/>
+                <circle cx="135" cy="150" r="16" class="bot__wheel"/>
+                <circle cx="185" cy="150" r="16" class="bot__wheel"/>
+                <path d="M200 76 L240 46 L262 70" class="bot__arm"/>
+                <path d="M262 70 l-8 14 M262 70 l12 10" class="bot__arm"/>
+                <circle cx="140" cy="96" r="6" class="bot__eye"/>
+                <rect x="40" y="166" width="240" height="4" rx="2" class="bot__ground"/>
+                <text x="160" y="40" class="bot__lbl" text-anchor="middle">KPIT SPARKLE 2023 · FINALIST</text>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">SINGORISON · 2023 · Robotics</p>
+              <h3>ScavengeX Bot</h3>
+              <p>Electronics and control systems for a semi-automatic robot that takes people out of hazardous manhole-cleaning work. Finalist at KPIT Sparkle 2023.</p>
+              <ul class="tags"><li>Electronics</li><li>Control systems</li><li>Robotics</li></ul>
+            </div>
+          </article>
+
+          <!-- Fibre -->
+          <article class="card reveal" data-cat="eng">
+            <div class="card__media" aria-hidden="true">
+              <svg viewBox="0 0 320 200">
+                <defs>
+                  <radialGradient id="field" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#5ef0ff" stop-opacity=".9"/>
+                    <stop offset=".45" stop-color="#8b7bff" stop-opacity=".35"/>
+                    <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="160" cy="100" r="70" class="fiber__clad"/>
+                <circle cx="160" cy="100" r="34" fill="url(#field)"/>
+                <g class="fiber__holes">
+                  <circle cx="160" cy="52" r="9"/><circle cx="194" cy="66" r="9"/>
+                  <circle cx="208" cy="100" r="9"/><circle cx="194" cy="134" r="9"/>
+                  <circle cx="160" cy="148" r="9"/><circle cx="126" cy="134" r="9"/>
+                  <circle cx="112" cy="100" r="9"/><circle cx="126" cy="66" r="9"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card__body">
+              <p class="card__meta">Birla Cable · 2025 · Simulation</p>
+              <h3>Field distribution in single-mode vs 8-corner photonic crystal fibre</h3>
+              <p>Finite-element electromagnetic analysis in COMSOL Multiphysics comparing a standard single-mode fibre with an eight-corner PCF design.</p>
+              <ul class="tags"><li>COMSOL</li><li>FEM</li><li>Optics</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">04 — Experience</p>
+          <h2>Where I've worked.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl reveal">
+            <div class="tl__when">Jun 2026 — Present</div>
+            <div class="tl__what">
+              <h3>TAMIZH Research &amp; Development <span class="tl__ta">| தமிழ</span></h3>
+              <p class="tl__role"><strong>XR Design Engineer</strong> · Nov 2026 — Present</p>
+              <p class="tl__role">Design Engineer Intern · Jun — Oct 2026</p>
+              <p>Smart-glasses UI for DigiLens ARGO, on-device validation, camera &amp; sensor testing (STM32, OIS camera), performance profiling, OpenXR runtime compatibility and embedded integration on Rubik Pi 3.</p>
+              <p class="tl__loc">Chennai, Tamil Nadu</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Feb — May 2026</div>
+            <div class="tl__what">
+              <h3>Akcero Software</h3>
+              <p class="tl__role"><strong>AR Developer Intern</strong></p>
+              <p>Educational AR modules for NCERT textbooks with Unity, AR Foundation and Vuforia. Reduced app size by 82% using Addressables and Firebase asset delivery.</p>
+              <p class="tl__loc">Hyderabad, Telangana</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Jun — Jul 2025</div>
+            <div class="tl__what">
+              <h3>Birla Cable Limited</h3>
+              <p class="tl__role"><strong>Project Intern</strong></p>
+              <p>Optical-fibre manufacturing and plant power systems; FEM field simulation in COMSOL comparing SMF and photonic crystal fibre.</p>
+              <p class="tl__loc">Rewa, Madhya Pradesh</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Jan — Feb 2025</div>
+            <div class="tl__what">
+              <h3>Satori XR</h3>
+              <p class="tl__role"><strong>XR Developer Intern</strong></p>
+              <p>Automobile XR application in Unity &amp; C# with interactive 3D vehicle models, AR/VR functionality and testing.</p>
+              <p class="tl__loc">Chennai, Tamil Nadu</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Jun — Aug 2024</div>
+            <div class="tl__what">
+              <h3>Industrial internships</h3>
+              <p class="tl__role"><strong>FANUC India</strong> · <strong>Hyundai Motor India</strong> · <strong>Salcomp</strong></p>
+              <p>CNC drive, servo and spindle-motor repair at FANUC; end-to-end SUV assembly and body-in-white at Hyundai; charger manufacturing for Vivo and Xiaomi at Salcomp.</p>
+              <p class="tl__loc">Chennai &amp; Sriperumbudur, Tamil Nadu</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Dec 2022 — Jun 2023</div>
+            <div class="tl__what">
+              <h3>SINGORISON</h3>
+              <p class="tl__role"><strong>Electronics Intern</strong></p>
+              <p>Electronics and control systems for ScavengeX Bot — KPIT Sparkle 2023 finalist.</p>
+              <p class="tl__loc">Chennai, Tamil Nadu</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="lead-roles reveal">
+          <h3 class="minor">Leadership &amp; community</h3>
+          <ul class="mini-grid">
+            <li><strong>CEG Tech Forum</strong><span>Project Domain Organizer — helping students turn ideas into working models</span><em>2022 — 2025</em></li>
+            <li><strong>Anna University Student Entrepreneurship Club</strong><span>Junior Head — Design (posters &amp; logos)</span><em>2023 — 2024</em></li>
+            <li><strong>Society of EEE — CEG</strong><span>Official Class Representative</span><em>2023 — 2024</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">05 — Skills &amp; recognition</p>
+          <h2>The toolkit.</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>XR &amp; engines</h3>
+            <ul class="chips"><li>Unity</li><li>Unreal Engine 5</li><li>OpenXR</li><li>XR Interaction Toolkit</li><li>AR Foundation</li><li>ARCore</li><li>Vuforia</li><li>Meta Quest</li><li>OpenVPS</li><li>Smart glasses</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Code &amp; delivery</h3>
+            <ul class="chips"><li>C#</li><li>Unity Addressables</li><li>Firebase</li><li>Android / ADB</li><li>TCP/IP integration</li><li>Qt</li><li>Git / GitHub</li><li>Performance profiling</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Design, 3D &amp; media</h3>
+            <ul class="chips"><li>Figma</li><li>Blender</li><li>SolidWorks</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>Canva</li><li>HUD / small-display UI</li><li>Notion</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Hardware &amp; engineering</h3>
+            <ul class="chips"><li>STM32</li><li>Rubik Pi 3</li><li>Sensors &amp; cameras</li><li>COMSOL Multiphysics</li><li>Control systems</li><li>Industrial electronics</li></ul>
+          </div>
+        </div>
+
+        <div class="recog">
+          <div class="recog__col reveal">
+            <h3 class="minor">Awards &amp; exhibitions</h3>
+            <ul class="list">
+              <li>Best Project Award — Dept. of Electrical &amp; Electronics Engineering, CEG</li>
+              <li>Late Shri T.V.S Mani Award — Neatness, Discipline, Behaviour &amp; Attitude</li>
+              <li>KPIT Sparkle 2023 — Finalist &amp; Project Display</li>
+              <li>Technovation'25 — Project Display</li>
+              <li>Manusys'24 — Project Display</li>
+            </ul>
+          </div>
+          <div class="recog__col reveal">
+            <h3 class="minor">Certifications</h3>
+            <ul class="list">
+              <li>Mastering VR: Fundamentals to Practice — IITM × Finland</li>
+              <li>Unreal Engine 5.6 Essential Training</li>
+              <li>Unity Essentials</li>
+              <li>Figma Essential Training</li>
+              <li>Graphic Design Essentials</li>
+              <li>Blender 4.0 Essential Training</li>
+              <li>EV Motor Control</li>
+            </ul>
+          </div>
+          <div class="recog__col reveal">
+            <h3 class="minor">Education</h3>
+            <ul class="list list--edu">
+              <li><strong>College of Engineering, Guindy — Anna University</strong><span>B.E. Electrical &amp; Electronics Engineering · 2022 — 2026 · CGPA 8.2 / 10</span></li>
+              <li><strong>Adhyapana School (CBSE), Madurai</strong><span>HSC 98.6% · SSLC 94.2%</span></li>
+            </ul>
+            <h3 class="minor minor--gap">Languages</h3>
+            <p class="muted">Tamil (native) · English (professional) · Hindi (elementary)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container reveal">
+        <p class="kicker">06 — Contact</p>
+        <h2 class="contact__title">Let's build something<br><em>immersive</em> together.</h2>
+        <p class="lead">Open to XR roles, collaborations and interesting experiments. Drop me an email or give me a call.</p>
+        <div class="contact__links">
+          <a class="contact__mail" href="mailto:santoshmohanasundaram@gmail.com">santoshmohanasundaram@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="contact__phone" href="tel:+917418077614">+91 74180 77614</a>
+        </div>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/santoshmohanasundaram/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/santoshmohanasundaram" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.instagram.com/santosh_mohanasundaram" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://topmate.io/santosh_mohanasundaram" target="_blank" rel="noopener">Book a call on Topmate</a></li>
+          <li><a href="assets/Santosh_XR_Resume.pdf" download>Résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Santosh Mohanasundaram</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
