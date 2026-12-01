@@ -24,22 +24,22 @@
   <header class="nav" id="top">
     <div class="container nav__inner">
       <a href="#top" class="logo" aria-label="Santosh Mohanasundaram, home">
-        <svg class="logo__mark" viewBox="0 0 48 24" aria-hidden="true">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
           <defs>
-            <linearGradient id="logo-stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient>
-            <linearGradient id="logo-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".28"/><stop offset="1" stop-color="#8b7bff" stop-opacity=".06"/></linearGradient>
-            <linearGradient id="logo-glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-            <clipPath id="logo-lenses"><path d="M5 7 L6.4 14.5 Q7 18 10.6 18 H15.6 Q19.2 18 19.8 14.5 L21 7 Z M27 7 L28.2 14.5 Q28.8 18 32.4 18 H37.4 Q41 18 41.6 14.5 L43 7 Z"/></clipPath>
+            <linearGradient id="sm-ink" gradientUnits="userSpaceOnUse" x1="12" y1="17" x2="52" y2="47"><stop offset="0" stop-color="#7af4ff"/><stop offset=".55" stop-color="#5ef0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient>
+            <linearGradient id="sm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".85"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#8b7bff" stop-opacity=".85"/></linearGradient>
+            <radialGradient id="sm-glow" cx=".25" cy=".15" r="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".2"/><stop offset=".6" stop-color="#8b7bff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+            <linearGradient id="sm-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <clipPath id="sm-tile"><rect x="1.5" y="1.5" width="61" height="61" rx="17"/></clipPath>
           </defs>
-          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M5 7 L6.4 14.5 Q7 18 10.6 18 H15.6 Q19.2 18 19.8 14.5 L21 7 Z M27 7 L28.2 14.5 Q28.8 18 32.4 18 H37.4 Q41 18 41.6 14.5 L43 7 Z" fill="url(#logo-glass)" stroke="url(#logo-stroke)" stroke-width="1.6"/>
-            <rect class="logo__glint" x="-14" y="4" width="10" height="18" fill="url(#logo-glint)" clip-path="url(#logo-lenses)" transform="skewX(-20)"/>
-            <path d="M1.5 7 H46.5" stroke="url(#logo-stroke)" stroke-width="2"/>
-            <path d="M21 10 Q24 8 27 10" stroke="url(#logo-stroke)" stroke-width="1.5"/>
-            <path class="logo__hud" d="M31 11.5 H35.5" stroke="#5ef0ff" stroke-width="1.2"/>
-            <circle class="logo__dot" cx="38.4" cy="11.5" r=".9" fill="#3dfc9a"/>
-            <circle cx="3.6" cy="10.2" r="1.3" fill="#07090d" stroke="url(#logo-stroke)" stroke-width="1"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="#0b0f15"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="url(#sm-glow)"/>
+          <g fill="none" stroke="url(#sm-ink)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-0.75 0)">
+            <path d="M27.5 23.5 C26.3 20.6 23.6 19 20 19 C15.4 19 12.5 21.4 12.5 25 C12.5 28.6 15.4 30.2 20 31.4 C24.8 32.6 28 34.4 28 38.6 C28 42.6 24.8 45 20.2 45 C16.2 45 13.2 43.3 12 40.3"/>
+            <path d="M35 45 V19 L43.5 33 L52 19 V45"/>
           </g>
+          <rect class="logo__shine" x="-40" y="-8" width="26" height="80" fill="url(#sm-shine)" clip-path="url(#sm-tile)"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="none" stroke="url(#sm-edge)" stroke-width="1.5"/>
         </svg>
         <span class="logo__name">Santosh<span>.</span></span>
       </a>
@@ -112,82 +112,45 @@
         </header>
 
         <div class="work">
-          <!-- ARGO -->
           <article class="card card--wide reveal">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200" class="hud">
-                <rect x="100" y="20" width="160" height="160" rx="6" class="hud__frame"/>
-                <text x="112" y="44" class="hud__txt">09:41</text>
-                <text x="248" y="44" class="hud__txt" text-anchor="end">87%</text>
-                <line x1="112" y1="54" x2="248" y2="54" class="hud__line"/>
-                <rect x="112" y="66" width="136" height="24" rx="4" class="hud__sel"/>
-                <text x="122" y="82" class="hud__txt hud__txt--inv">▸ Navigation</text>
-                <text x="122" y="110" class="hud__txt">  Camera</text>
-                <text x="122" y="134" class="hud__txt">  Messages</text>
-                <text x="122" y="158" class="hud__txt">  Settings</text>
-                <circle cx="56" cy="100" r="22" class="hud__ring"/>
-                <path d="M56 84v32M40 100h32" class="hud__line"/>
-                <text x="56" y="140" class="hud__cap" text-anchor="middle">scroll-wheel</text>
-                <text x="180" y="196" class="hud__cap" text-anchor="middle">480 × 480 · monochrome green</text>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/argo-hud/cover.jpg" alt="Green heads-up interface text glowing inside a smart-glasses lens" width="478" height="299" loading="lazy" decoding="async" style="view-transition-name: cover-argo-hud">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 1 video</span>
             </div>
             <div class="card__body">
               <p class="card__meta">TAMIZH R&amp;D · 2026 · Smart glasses</p>
               <h3>Heads-up interface for DigiLens ARGO smart glasses</h3>
-              <p>Designed smart-glasses interface flows in Figma and built them in Unity for a 480 × 480 monochrome green display — animations, panel transitions, scrolling, button interactions, typography and audio feedback, all tested on-device.</p>
-              <ul class="card__points">
-                <li>Tested camera &amp; sensor workflows (STM32, OIS camera) via Android Logcat and TCP-based Unity integration</li>
-                <li>Investigated profiling, Android OS flashing, GPU/OpenCL, display flicker and OpenXR runtime issues on ARGO and Rubik Pi 3</li>
-                <li>Measured Bluetooth vs Wi-Fi camera-frame transfer — frame counts and battery usage</li>
-              </ul>
-              <ul class="tags"><li>Unity</li><li>Figma</li><li>OpenXR</li><li>STM32</li><li>Rubik Pi 3</li><li>ADB</li></ul>
+              <p>Smart-glasses interface flows designed in Figma and built in Unity for a 480 × 480 monochrome green display, then tested on the real device.</p>
+              <ul class="tags"><li>Figma</li><li>Unity</li><li>C#</li><li>OpenXR</li><li>STM32</li><li>Rubik Pi 3</li></ul>
+              <a class="card__cta" href="project.html?p=argo-hud">View project<span class="sr-only">: Heads-up interface for DigiLens ARGO smart glasses</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- Akcero -->
           <article class="card card--wide card--flip reveal">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <path d="M60 150 L160 170 L260 150 L260 140 L160 160 L60 140 Z" class="ar__book"/>
-                <path d="M60 140 L160 160 L160 150 L60 130Z M260 140 L160 160 L160 150 L260 130Z" class="ar__page"/>
-                <rect x="120" y="128" width="80" height="22" class="ar__marker" transform="skewX(-10)"/>
-                <g class="ar__float">
-                  <path d="M160 40 L196 60 L196 100 L160 120 L124 100 L124 60 Z" class="ar__cube"/>
-                  <path d="M124 60 L160 80 L196 60 M160 80 L160 120" class="ar__cube"/>
-                </g>
-                <path d="M160 124 L160 138" class="ar__beam"/>
-                <text x="268" y="40" class="ar__lbl" text-anchor="end">238 MB</text>
-                <text x="268" y="58" class="ar__lbl ar__lbl--hi" text-anchor="end">→ 43 MB</text>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/ncert-ar/cover.jpg" alt="A 3D sunflower standing on an open science textbook in augmented reality" width="1200" height="750" loading="lazy" decoding="async" style="view-transition-name: cover-ncert-ar">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 1 video</span>
             </div>
             <div class="card__body">
               <p class="card__meta">Akcero Software · 2026 · Educational AR</p>
               <h3>AR learning modules for NCERT textbooks</h3>
-              <p>Built interactive AR experiences that bring school textbook pages to life on Android, with Vuforia Extended Tracking so 3D content stays visible even when the page leaves the camera view.</p>
-              <ul class="card__points">
-                <li>Designed an Addressables + Firebase asset-delivery workflow that cut the APK from <strong>238 MB to 43 MB (−82%)</strong></li>
-                <li>Validated content loading, tracking and asset delivery on supported Android devices</li>
-              </ul>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>AR Foundation</li><li>Vuforia</li><li>Addressables</li><li>Firebase</li></ul>
+              <p>Interactive AR lessons that bring textbook pages to life on Android, plus an asset pipeline that made the app 82% smaller.</p>
+              <ul class="tags"><li>Unity</li><li>C#</li><li>AR Foundation</li><li>Vuforia</li><li>Unity Addressables</li><li>Firebase</li></ul>
+              <a class="card__cta" href="project.html?p=ncert-ar">View project<span class="sr-only">: AR learning modules for NCERT textbooks</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- Satori -->
           <article class="card card--wide reveal">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <path d="M90 80 Q90 62 110 62 H210 Q230 62 230 80 V122 Q230 140 210 140 H184 Q172 140 166 128 L160 118 L154 128 Q148 140 136 140 H110 Q90 140 90 122 Z" class="vr__hs"/>
-                <circle cx="128" cy="101" r="16" class="vr__lens"/>
-                <circle cx="192" cy="101" r="16" class="vr__lens"/>
-                <path d="M90 92 H66 M230 92 H254" class="vr__hs"/>
-                <ellipse cx="160" cy="176" rx="110" ry="10" class="vr__ring"/>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/automobile-xr/cover.jpg" alt="A red and black TVS Ntorq 125 scooter placed on a tiled floor in augmented reality" width="1235" height="772" loading="lazy" decoding="async" style="view-transition-name: cover-automobile-xr">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h3l1.2-1.8h3.6L11 4.5h3v8.5H2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="8.6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg> 1 photo</span>
             </div>
             <div class="card__body">
               <p class="card__meta">Satori XR · 2025 · Automotive XR</p>
               <h3>Automobile XR application</h3>
-              <p>Developed an automotive XR app in Unity and C#, integrating interactive 3D vehicle models into immersive AR/VR experiences, and tested interaction and visualisation of automotive components.</p>
+              <p>Interactive 3D vehicle models in AR, so people can explore a scooter part by part in their own space.</p>
               <ul class="tags"><li>Unity</li><li>C#</li><li>ARCore</li><li>AR / VR</li></ul>
+              <a class="card__cta" href="project.html?p=automobile-xr">View project<span class="sr-only">: Automobile XR application</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>
@@ -210,172 +173,103 @@
         </header>
 
         <div class="work projects">
-          <!-- VR teleoperated EV -->
           <article class="card card--wide reveal" data-cat="xr eng">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <!-- headset -->
-                <path d="M30 70 Q30 58 42 58 H98 Q110 58 110 70 V92 Q110 104 98 104 H82 L70 94 L58 104 H42 Q30 104 30 92 Z" class="vr__hs"/>
-                <circle cx="52" cy="81" r="9" class="vr__lens"/><circle cx="88" cy="81" r="9" class="vr__lens"/>
-                <!-- signal -->
-                <path d="M124 80 q10 -10 20 0 q10 10 20 0 q10 -10 20 0" class="sig"/>
-                <!-- scooter -->
-                <circle cx="214" cy="146" r="20" class="bot__wheel"/>
-                <circle cx="290" cy="146" r="20" class="bot__wheel"/>
-                <path d="M214 146 L240 120 H272 L290 146 M240 120 L232 84 H220 M272 120 L266 104 H244" class="ev__frame"/>
-                <rect x="198" y="40" width="44" height="20" rx="4" class="ev__abs"/>
-                <text x="220" y="54" class="ev__txt" text-anchor="middle">ABS</text>
-                <text x="70" y="140" class="hud__cap" text-anchor="middle">first-person control</text>
-                <text x="70" y="186" class="bot__lbl" text-anchor="middle">BEST PROJECT · EEE</text>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/vr-ev/cover.jpg" alt="Professors and the project team examining the electric two-wheeler during the evaluation" width="1152" height="720" loading="lazy" decoding="async" style="view-transition-name: cover-vr-ev">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 1 video · 1 photo</span>
             </div>
             <div class="card__body">
+              <p class="card__status"><span class="card__status-dot" aria-hidden="true"></span>Research paper in progress</p>
               <p class="card__meta">Final-year project · 2025 — 2026 · VR + EV</p>
               <h3>VR-teleoperated electric two-wheeler with anti-lock braking</h3>
-              <p>A virtual-reality teleoperation system that lets a rider control an electric two-wheeler remotely with an immersive first-person view, paired with an adaptive ABS that regulates brake pressure dynamically.</p>
-              <ul class="card__points">
-                <li><strong>Best Project Award</strong> — Department of Electrical &amp; Electronics Engineering, CEG</li>
-              </ul>
+              <p>Drive an electric two-wheeler remotely through a VR headset, with an adaptive ABS controlling the brakes. Winner of the Best Project Award.</p>
               <ul class="tags"><li>VR</li><li>Teleoperation</li><li>ABS control</li><li>Electric vehicles</li></ul>
+              <a class="card__cta" href="project.html?p=vr-ev">View project<span class="sr-only">: VR-teleoperated electric two-wheeler with anti-lock braking</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- ATM -->
           <article class="card card--wide card--flip reveal" data-cat="xr">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <g class="atm__layer atm__layer--3"><path d="M160 34 L250 70 L160 106 L70 70 Z"/></g>
-                <g class="atm__layer atm__layer--2"><path d="M160 64 L250 100 L160 136 L70 100 Z"/></g>
-                <g class="atm__layer atm__layer--1"><path d="M160 94 L250 130 L160 166 L70 130 Z"/></g>
-                <path d="M130 128 l14 -10 l14 6 l18 -14 l14 8" class="atm__scene"/>
-                <text x="262" y="74" class="hud__cap">t − 2</text>
-                <text x="262" y="104" class="hud__cap">t − 1</text>
-                <text x="262" y="134" class="ar__lbl ar__lbl--hi">now</text>
-                <circle cx="40" cy="44" r="18" class="atm__clock"/>
-                <path d="M40 32 V44 L50 50" class="atm__clock"/>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/atm/cover.jpg" alt="A student wearing a Meta Quest headset at a crowded project exhibition" width="800" height="500" loading="lazy" decoding="async" style="view-transition-name: cover-atm">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 2 videos · 4 photos</span>
             </div>
             <div class="card__body">
+              <p class="card__status"><span class="card__status-dot" aria-hidden="true"></span>Research paper in progress</p>
               <p class="card__meta">Research lead · 2024 — 2025 · Spatial computing</p>
               <h3>Artificial Time Machine (A.T.M)</h3>
-              <p>Led a research team tackling a key barrier to Metaverse adoption — avatar-based human representation — by building an XR system that continuously captures and reconstructs real-world environments over time.</p>
-              <ul class="card__points">
-                <li>Lets users explore past events in a 3D spatiotemporal framework</li>
-                <li>Enables immersive monitoring, activity analysis and realistic human representation for better situational awareness</li>
-              </ul>
-              <ul class="tags"><li>XR</li><li>3D reconstruction</li><li>Metaverse</li><li>Research</li></ul>
+              <p>An XR system that keeps capturing real spaces, so people can step back into past moments in 3D, as themselves rather than avatars.</p>
+              <ul class="tags"><li>XR</li><li>3D reconstruction</li><li>Meta Quest</li><li>Unity</li><li>Research</li></ul>
+              <a class="card__cta" href="project.html?p=atm">View project<span class="sr-only">: Artificial Time Machine (A.T.M)</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- AutoScope AR -->
-          <article class="card reveal" data-cat="xr">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <rect x="104" y="18" width="112" height="170" rx="16" class="phone"/>
-                <path d="M128 120 L140 102 H182 L196 120 H204 V134 H116 V120 Z" class="ar__cube"/>
-                <circle cx="136" cy="136" r="8" class="vr__lens"/><circle cx="184" cy="136" r="8" class="vr__lens"/>
-                <rect x="126" y="40" width="68" height="20" rx="10" class="toggle"/>
-                <rect x="160" y="42" width="32" height="16" rx="8" class="toggle__on"/>
-                <text x="143" y="54" class="hud__cap" text-anchor="middle">3D</text>
-                <text x="176" y="54" class="toggle__txt" text-anchor="middle">AR</text>
-                <path d="M120 160 H200" class="ar__beam"/>
-              </svg>
+          <article class="card card--half reveal" data-cat="xr">
+            <div class="card__media">
+              <img src="assets/projects/autoscope/cover.jpg" alt="A green sports car in a virtual 3D garage" width="576" height="360" loading="lazy" decoding="async" style="view-transition-name: cover-autoscope">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 1 video · 2 photos</span>
             </div>
             <div class="card__body">
               <p class="card__meta">2024 — 2025 · Mobile AR</p>
               <h3>AutoScope AR</h3>
-              <p>An AR vehicle-visualisation app for exploring high-fidelity car models in both 3D and AR modes — with seamless mode switching, intuitive navigation, interactive controls and immersive audio.</p>
+              <p>Pick a vehicle, walk around it in a 3D garage, then switch to AR and park it in the real world.</p>
               <ul class="tags"><li>Unity</li><li>ARCore</li><li>C#</li></ul>
+              <a class="card__cta" href="project.html?p=autoscope">View project<span class="sr-only">: AutoScope AR</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- ElectroLearn VR -->
-          <article class="card reveal" data-cat="xr">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <circle cx="160" cy="100" r="62" class="motor__stator"/>
-                <circle cx="160" cy="100" r="34" class="motor__rotor"/>
-                <g class="motor__coils">
-                  <rect x="152" y="30" width="16" height="22" rx="3"/><rect x="152" y="148" width="16" height="22" rx="3"/>
-                  <rect x="90" y="92" width="22" height="16" rx="3"/><rect x="208" y="92" width="22" height="16" rx="3"/>
-                </g>
-                <path d="M164 82 L152 102 H166 L156 120" class="motor__bolt"/>
-              </svg>
+          <article class="card card--half reveal" data-cat="xr">
+            <div class="card__media">
+              <img src="assets/projects/electrolearn/cover.jpg" alt="A low-poly night scene outside a garage with ElectroLearn VR instructions" width="950" height="594" loading="lazy" decoding="async" style="view-transition-name: cover-electrolearn">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> 1 video · 1 photo</span>
             </div>
             <div class="card__body">
-              <p class="card__meta">2024 · Educational VR</p>
+              <p class="card__meta">Educational VR · 2024</p>
               <h3>ElectroLearn VR</h3>
-              <p>A VR learning experience that teaches electrical machines hands-on — electric scooters, induction motors and DC motors — by letting students explore them in 3D.</p>
+              <p>A VR garage where students walk around electric scooters, induction motors and DC motors to see how they&#x27;re built.</p>
               <ul class="tags"><li>VR</li><li>Unity</li><li>EdTech</li></ul>
+              <a class="card__cta" href="project.html?p=electrolearn">View project<span class="sr-only">: ElectroLearn VR</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- Solenix -->
           <article class="card reveal" data-cat="eng">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <rect x="70" y="70" width="150" height="60" rx="6" class="sol__body"/>
-                <path d="M86 70 v60 M102 70 v60 M118 70 v60 M134 70 v60 M150 70 v60 M166 70 v60 M182 70 v60 M198 70 v60" class="sol__coil"/>
-                <g class="sol__plunger"><rect x="150" y="88" width="110" height="24" rx="4"/></g>
-                <path d="M70 150 q20 -14 40 0 t40 0 t40 0 t40 0" class="sig"/>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/solenix/cover.jpg" alt="A student team standing behind an engine connected to electronics" width="800" height="500" loading="lazy" decoding="async" style="view-transition-name: cover-solenix">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h3l1.2-1.8h3.6L11 4.5h3v8.5H2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="8.6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg> 3 photos</span>
             </div>
             <div class="card__body">
-              <p class="card__meta">2023 — 2024 · Electromechanical</p>
+              <p class="card__meta">2023 — 24 · Electromechanical</p>
               <h3>Solenix IC: Power Pulse</h3>
-              <p>An electrically assisted internal-combustion engine using a solenoid-based actuation system — including coil design and COMSOL electrical simulation for performance and efficiency analysis.</p>
-              <ul class="tags"><li>COMSOL</li><li>Coil design</li><li>Simulation</li></ul>
+              <p>An internal-combustion engine assisted by a solenoid actuator, from coil design and COMSOL simulation to a working build.</p>
+              <ul class="tags"><li>COMSOL</li><li>Coil design</li><li>Simulation</li><li>IC engines</li></ul>
+              <a class="card__cta" href="project.html?p=solenix">View project<span class="sr-only">: Solenix IC: Power Pulse</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- ScavengeX -->
           <article class="card reveal" data-cat="eng">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <rect x="110" y="70" width="100" height="60" rx="8" class="bot__body"/>
-                <circle cx="135" cy="150" r="16" class="bot__wheel"/>
-                <circle cx="185" cy="150" r="16" class="bot__wheel"/>
-                <path d="M200 76 L240 46 L262 70" class="bot__arm"/>
-                <path d="M262 70 l-8 14 M262 70 l12 10" class="bot__arm"/>
-                <circle cx="140" cy="96" r="6" class="bot__eye"/>
-                <rect x="40" y="166" width="240" height="4" rx="2" class="bot__ground"/>
-                <text x="160" y="40" class="bot__lbl" text-anchor="middle">KPIT SPARKLE 2023 · FINALIST</text>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/scavengex/cover.jpg" alt="The ScavengeX robot on display next to its specification card" width="1200" height="750" loading="lazy" decoding="async" style="view-transition-name: cover-scavengex">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h3l1.2-1.8h3.6L11 4.5h3v8.5H2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="8.6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg> 2 photos</span>
             </div>
             <div class="card__body">
               <p class="card__meta">SINGORISON · 2023 · Robotics</p>
               <h3>ScavengeX Bot</h3>
-              <p>Electronics and control systems for a semi-automatic robot that takes people out of hazardous manhole-cleaning work. Finalist at KPIT Sparkle 2023.</p>
+              <p>A semi-automatic robot that cleans sewer lines so people don&#x27;t have to go into manholes. Finalist at KPIT Sparkle 2023.</p>
               <ul class="tags"><li>Electronics</li><li>Control systems</li><li>Robotics</li></ul>
+              <a class="card__cta" href="project.html?p=scavengex">View project<span class="sr-only">: ScavengeX Bot</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
 
-          <!-- Fibre -->
           <article class="card reveal" data-cat="eng">
-            <div class="card__media" aria-hidden="true">
-              <svg viewBox="0 0 320 200">
-                <defs>
-                  <radialGradient id="field" cx="50%" cy="50%" r="50%">
-                    <stop offset="0" stop-color="#5ef0ff" stop-opacity=".9"/>
-                    <stop offset=".45" stop-color="#8b7bff" stop-opacity=".35"/>
-                    <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
-                  </radialGradient>
-                </defs>
-                <circle cx="160" cy="100" r="70" class="fiber__clad"/>
-                <circle cx="160" cy="100" r="34" fill="url(#field)"/>
-                <g class="fiber__holes">
-                  <circle cx="160" cy="52" r="9"/><circle cx="194" cy="66" r="9"/>
-                  <circle cx="208" cy="100" r="9"/><circle cx="194" cy="134" r="9"/>
-                  <circle cx="160" cy="148" r="9"/><circle cx="126" cy="134" r="9"/>
-                  <circle cx="112" cy="100" r="9"/><circle cx="126" cy="66" r="9"/>
-                </g>
-              </svg>
+            <div class="card__media">
+              <img src="assets/projects/fibre/cover.jpg" alt="A 3D plot of an optical fibre&#x27;s electric field, peaking sharply at the core" width="810" height="506" loading="lazy" decoding="async" style="view-transition-name: cover-fibre">
+              <span class="card__badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5h3l1.2-1.8h3.6L11 4.5h3v8.5H2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="8.6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg> 3 photos</span>
             </div>
             <div class="card__body">
               <p class="card__meta">Birla Cable · 2025 · Simulation</p>
               <h3>Field distribution in single-mode vs 8-corner photonic crystal fibre</h3>
-              <p>Finite-element electromagnetic analysis in COMSOL Multiphysics comparing a standard single-mode fibre with an eight-corner PCF design.</p>
+              <p>Finite-element simulation in COMSOL comparing how light is guided in a standard fibre and a photonic crystal fibre.</p>
               <ul class="tags"><li>COMSOL</li><li>FEM</li><li>Optics</li></ul>
+              <a class="card__cta" href="project.html?p=fibre">View project<span class="sr-only">: Field distribution in single-mode vs 8-corner photonic crystal fibre</span> <span class="card__arrow" aria-hidden="true">→</span></a>
             </div>
           </article>
         </div>

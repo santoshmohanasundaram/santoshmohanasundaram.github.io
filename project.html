@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project — Santosh Mohanasundaram</title>
+  <meta name="description" content="A project by Santosh Mohanasundaram, XR Design Engineer.">
+  <meta name="author" content="Santosh Mohanasundaram">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="index.html" class="logo" aria-label="Santosh Mohanasundaram, home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="sm-ink" gradientUnits="userSpaceOnUse" x1="12" y1="17" x2="52" y2="47"><stop offset="0" stop-color="#7af4ff"/><stop offset=".55" stop-color="#5ef0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient>
+            <linearGradient id="sm-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".85"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#8b7bff" stop-opacity=".85"/></linearGradient>
+            <radialGradient id="sm-glow" cx=".25" cy=".15" r="1"><stop offset="0" stop-color="#5ef0ff" stop-opacity=".2"/><stop offset=".6" stop-color="#8b7bff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+            <linearGradient id="sm-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <clipPath id="sm-tile"><rect x="1.5" y="1.5" width="61" height="61" rx="17"/></clipPath>
+          </defs>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="#0b0f15"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="url(#sm-glow)"/>
+          <g fill="none" stroke="url(#sm-ink)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-0.75 0)">
+            <path d="M27.5 23.5 C26.3 20.6 23.6 19 20 19 C15.4 19 12.5 21.4 12.5 25 C12.5 28.6 15.4 30.2 20 31.4 C24.8 32.6 28 34.4 28 38.6 C28 42.6 24.8 45 20.2 45 C16.2 45 13.2 43.3 12 40.3"/>
+            <path d="M35 45 V19 L43.5 33 L52 19 V45"/>
+          </g>
+          <rect class="logo__shine" x="-40" y="-8" width="26" height="80" fill="url(#sm-shine)" clip-path="url(#sm-tile)"/>
+          <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="none" stroke="url(#sm-edge)" stroke-width="1.5"/>
+        </svg>
+        <span class="logo__name">Santosh<span>.</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav__bar"></span><span class="nav__bar"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul id="nav-menu" class="nav__menu">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#contact" class="btn btn--small">Let's talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Filled in by project.js from projects.js -->
+  <main id="main">
+    <noscript>
+      <div class="container pj-missing">
+        <h1>This page needs JavaScript</h1>
+        <p class="muted">Turn on JavaScript to see the project, or go back to <a href="index.html#projects">all projects</a>.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <!-- Full-screen viewer for photos and videos -->
+  <dialog class="lb" id="lightbox" aria-label="Media viewer">
+    <div class="lb__media" id="lb-media"></div>
+    <p class="lb__cap"><span class="lb__count" id="lb-count"></span><span id="lb-cap"></span></p>
+    <button class="lb__btn lb__close" id="lb-close" type="button" aria-label="Close">✕</button>
+    <button class="lb__btn lb__prev" id="lb-prev" type="button" aria-label="Previous">←</button>
+    <button class="lb__btn lb__next" id="lb-next" type="button" aria-label="Next">→</button>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Santosh Mohanasundaram</p>
+      <a href="index.html#projects">← All projects</a>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="project.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
